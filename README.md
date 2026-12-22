@@ -10,7 +10,7 @@ Felten E, Raj M, Seamans R (2021) Occupational, industry, and geographic exposur
 
 Below is a list of data posted on this page:
  
-Data Appendix A: AIOE Scores by Occupation. Contains the constructed AIOE scores by occupation indexed by six-digit SOC code.
+Data Appendix A: AIOE Scores by Occupation. Contains the constructed AIOE scores by occupation indexed by six-digit 2010 SOC code.
 
 Data Appendix B: AIIE Scores by Industry. Contains the constructed AIIE scores by industry indexed by four-digit NAICS code.
 
@@ -22,6 +22,8 @@ Data Appendix E: Standardized Ability-Level AI Exposure. Contains the standardiz
 
 The files within the input folder contain the code and underlying files that construct the data in the Data Appendix. 
 
-In addition, we have added data and code to produce AIOE scores for the generative AI applications of image generation and language modeling.
+In addition, we have added data and code to produce AIOE scores for the generative AI applications of image generation and language modeling. These files use the same 2010 SOC codes.
+
+Note that the occupation codes are from the 2010 SOC, not the 2018 SOC. 88 of the 774 codes, including all of the computer occupations (15-1111 to 15-1199), do not exist in the 2018 SOC, so data coded to the 2018 SOC should be mapped with the BLS 2010 to 2018 SOC crosswalk before merging.
 
 For  questions and comments regarding the datasets, please feel free to reach out at manavraj@wharton.upenn.edu or rseamans@stern.nyu.edu.
